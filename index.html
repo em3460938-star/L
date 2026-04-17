@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex & Fiscum | Finanzas, Economía y Asesoría Legal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .ad-placeholder { 
+            background: #f3f4f6; 
+            border: 2px dashed #d1d5db; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: #9ca3af; 
+            font-size: 0.875rem; 
+            border-radius: 0.5rem;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navegación Principal -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <div class="bg-blue-800 text-white p-2 rounded-lg mr-3">
+                        <i class="fas fa-balance-scale text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-extrabold text-blue-900 tracking-tight">LEX&FISCUM</span>
+                </div>
+                <div class="hidden md:flex space-x-10">
+                    <a href="#inicio" class="text-gray-700 hover:text-blue-800 font-semibold transition">Inicio</a>
+                    <a href="#economia" class="text-gray-700 hover:text-blue-800 font-semibold transition">Economía</a>
+                    <a href="#legal" class="text-gray-700 hover:text-blue-800 font-semibold transition">Legal</a>
+                    <a href="#calculadora" class="text-gray-700 hover:text-blue-800 font-semibold transition">Herramientas</a>
+                    <a href="#contacto" class="bg-blue-800 text-white px-5 py-2.5 rounded-full font-bold hover:bg-blue-700 shadow-lg transition transform hover:-translate-y-0.5">Consultoría</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-blue-900 text-2xl"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Espacio para Anuncio Superior (AdSense Ready) -->
+    <div class="max-w-7xl mx-auto px-4 py-6">
+        <div class="ad-placeholder h-28 w-full">
+            <div class="text-center">
+                <p class="font-bold">Espacio Publicitario Disponible</p>
+                <p class="text-xs">Banner Horizontal (728x90)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section con Identidad de Marca -->
+    <header id="inicio" class="hero-gradient text-white py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <span class="inline-block px-4 py-1 bg-blue-700 rounded-full text-sm font-bold mb-4 uppercase tracking-widest">Portal Oficial lexyfiscum.com</span>
+                <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6 text-white">Domina tus finanzas con criterio legal</h1>
+                <p class="text-xl text-blue-100 mb-10 leading-relaxed max-w-lg">Proveemos análisis económico de alto nivel y asesoría jurídica especializada para asegurar tu crecimiento patrimonial.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#legal" class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 shadow-xl transition">Servicios Legales</a>
+                    <a href="#economia" class="bg-transparent border-2 border-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-900 transition">Análisis Económico</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-full max-w-md aspect-square bg-blue-800/30 backdrop-blur-sm rounded-3xl border border-blue-400/30 flex items-center justify-center shadow-2xl">
+                    <i class="fas fa-chart-pie text-[150px] text-blue-300 opacity-40"></i>
+                    <p class="absolute bottom-6 text-xs text-blue-200">Visualización de Datos de Mercado</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="max-w-7xl mx-auto px-4 py-16">
+        
+        <!-- Grid de Servicios -->
+        <section id="legal" class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-20">
+            <div class="bg-white p-10 rounded-2xl shadow-sm border border-gray-100 hover:border-blue-300 transition-all group">
+                <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-800 text-2xl mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">Derecho Fiscal</h3>
+                <p class="text-gray-600 leading-relaxed">Estrategias legales para la optimización de impuestos y cumplimiento tributario internacional.</p>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-sm border border-gray-100 hover:border-blue-300 transition-all group">
+                <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-800 text-2xl mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">Economía Real</h3>
+                <p class="text-gray-600 leading-relaxed">Reportes detallados sobre la inflación, tasas de interés y su impacto en tus inversiones.</p>
+            </div>
+            <div class="bg-white p-10 rounded-2xl shadow-sm border border-gray-100 hover:border-blue-300 transition-all group">
+                <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-800 text-2xl mb-6 group-hover:bg-blue-800 group-hover:text-white transition-colors">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4 text-gray-800">Protección Legal</h3>
+                <p class="text-gray-600 leading-relaxed">Blindaje patrimonial y contratos civiles para asegurar el futuro de tu familia o empresa.</p>
+            </div>
+        </section>
+
+        <!-- Sección de Artículos y Sidebar -->
+        <div id="economia" class="flex flex-col lg:flex-row gap-12">
+            <div class="lg:w-2/3">
+                <h2 class="text-3xl font-black mb-10 text-gray-900 flex items-center">
+                    <span class="w-10 h-1 bg-blue-800 mr-4"></span>
+                    Últimas Publicaciones
+                </h2>
+                
+                <!-- Artículo 1 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow border border-gray-100 mb-10">
+                    <div class="h-60 bg-gray-200 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-400 font-medium">
+                            [Imagen de Análisis Bursátil]
+                        </div>
+                        <div class="absolute top-4 left-4 bg-blue-800 text-white px-3 py-1 rounded-md text-xs font-bold uppercase">Tendencias</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-extrabold text-gray-900 mb-4 hover:text-blue-800 cursor-pointer leading-tight transition">Impacto del nuevo régimen fiscal en inversores de criptomonedas</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Analizamos las recientes reformas legales que afectan directamente a quienes operan con activos digitales en el territorio nacional...</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-blue-900 flex items-center justify-center text-white text-xs font-bold">L&F</div>
+                                <div>
+                                    <p class="text-sm font-bold text-gray-800">Equipo Legal Lex & Fiscum</p>
+                                    <p class="text-xs text-gray-500">Mayo 18, 2024</p>
+                                </div>
+                            </div>
+                            <button class="text-blue-800 font-bold text-sm flex items-center gap-2 hover:gap-3 transition-all">Leer más <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="ad-placeholder h-40 w-full mb-10">Anuncio Nativo (Publicidad de Contenido)</div>
+            </div>
+
+            <!-- Sidebar Estratégica -->
+            <aside class="lg:w-1/3">
+                <div class="bg-blue-900 p-8 rounded-2xl text-white mb-10 shadow-xl relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h4 class="text-2xl font-bold mb-4 leading-tight">Boletín Exclusivo lexyfiscum.com</h4>
+                        <p class="text-blue-100 text-sm mb-6 leading-relaxed">Únete a más de 5,000 profesionales que reciben análisis legal y financiero cada lunes.</p>
+                        <input type="email" placeholder="Escribe tu correo" class="w-full px-5 py-3 rounded-xl bg-blue-800 border border-blue-700 text-white placeholder-blue-300 mb-4 focus:ring-2 focus:ring-blue-400 outline-none">
+                        <button class="w-full bg-white text-blue-900 py-3 rounded-xl font-black hover:bg-blue-50 transition shadow-lg">SUSCRIBIRME AHORA</button>
+                    </div>
+                    <i class="fas fa-envelope-open-text absolute -bottom-4 -right-4 text-7xl text-blue-800/50"></i>
+                </div>
+
+                <div class="ad-placeholder h-[600px] w-full sticky top-28">
+                    <div class="text-center p-6">
+                        <p class="font-bold text-gray-400">Anuncio Sidebar</p>
+                        <p class="text-xs text-gray-400 mt-2">Medio Robapáginas (300x600)</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Calculadora Profesional -->
+        <section id="calculadora" class="mt-20 bg-white p-8 md:p-16 rounded-[2.5rem] shadow-2xl border border-blue-50">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <span class="text-blue-800 font-bold uppercase tracking-widest text-sm">Herramientas Lex & Fiscum</span>
+                    <h2 class="text-4xl font-black mt-2 text-gray-900">Simulador de Interés Compuesto</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2 uppercase">Inversión Inicial</label>
+                            <div class="relative">
+                                <span class="absolute left-4 top-3 text-gray-400">$</span>
+                                <input type="number" id="principal" value="5000" class="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none font-bold">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2 uppercase">Aporte Mes</label>
+                                <input type="number" id="monthly" value="200" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none font-bold">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2 uppercase">Tasa Anual %</label>
+                                <input type="number" id="rate" value="10" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none font-bold">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2 uppercase">Plazo (Años)</label>
+                            <input type="range" id="years" min="1" max="50" value="15" class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-blue-800" oninput="this.nextElementSibling.innerText = this.value + ' años'">
+                            <span class="text-sm font-bold text-blue-800 mt-2 block">15 años</span>
+                        </div>
+                        <button onclick="calculateInvestment()" class="w-full bg-blue-800 text-white py-4 rounded-xl font-black hover:bg-blue-900 shadow-xl transition-all transform active:scale-95 uppercase tracking-widest">Calcular Rendimiento</button>
+                    </div>
+                    <div class="bg-blue-50 p-10 rounded-3xl border border-blue-100 flex flex-col justify-center items-center">
+                        <p class="text-blue-900 font-bold text-sm uppercase mb-4 tracking-widest">Resultado Proyectado</p>
+                        <p id="resultDisplay" class="text-6xl font-black text-blue-800 tracking-tighter">$125,600</p>
+                        <div class="mt-8 p-4 bg-white rounded-xl shadow-sm border border-blue-200 text-center">
+                            <p class="text-xs text-blue-900 font-bold uppercase mb-1">Nota Legal</p>
+                            <p class="text-[10px] text-gray-500 leading-tight">Resultados brutos estimados. Las tasas de rendimiento pasadas no garantizan resultados futuros. Consulta a tu asesor de Lex & Fiscum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Corporativo -->
+    <footer id="contacto" class="bg-gray-900 text-gray-300 py-20 mt-20">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-16">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center text-white mb-8">
+                    <i class="fas fa-balance-scale mr-3 text-2xl text-blue-500"></i>
+                    <span class="text-2xl font-black">LEX&FISCUM</span>
+                </div>
+                <p class="text-sm leading-relaxed mb-8">Líderes en divulgación financiera y legal. Ayudamos a ciudadanos y empresas a navegar la complejidad del sistema económico moderno bajo el dominio lexyfiscum.com.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-800 transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-400 transition"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-black uppercase text-sm mb-8 tracking-widest">Categorías</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition">Derecho Civil</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Macroeconomía</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Inversión Patrimonial</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Análisis de Mercado</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-black uppercase text-sm mb-8 tracking-widest">Recursos</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition">Glosario Fiscal</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Calculadoras</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Webinars Legales</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Consultoría Directa</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-black uppercase text-sm mb-8 tracking-widest">Información Legal</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition">Política de Privacidad</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Términos de Uso</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Aviso sobre Inversiones</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-gray-800 text-center">
+            <p class="text-xs text-gray-500 font-medium">
+                © 2024 Portal de Finanzas y Asesoría Legal Lex & Fiscum. Todos los derechos reservados. 
+                Registrado bajo el dominio oficial lexyfiscum.com
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function calculateInvestment() {
+            const principal = parseFloat(document.getElementById('principal').value);
+            const monthly = parseFloat(document.getElementById('monthly').value);
+            const rate = parseFloat(document.getElementById('rate').value) / 100 / 12;
+            const years = parseFloat(document.getElementById('years').value) * 12;
+
+            let total = principal * Math.pow(1 + rate, years);
+            for (let i = 1; i <= years; i++) {
+                total += monthly * Math.pow(1 + rate, years - i);
+            }
+
+            document.getElementById('resultDisplay').innerText = 
+                new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(total);
+        }
+
+        // Evento para actualizar el label de años en el slider
+        document.getElementById('years').addEventListener('input', function() {
+            calculateInvestment();
+        });
+        
+        // Ejecución inicial
+        window.onload = calculateInvestment;
+    </script>
+</body>
+</html>
